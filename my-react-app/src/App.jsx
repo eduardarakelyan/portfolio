@@ -2,7 +2,7 @@ import './App.css'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Banner from './components/Banner'
 import SearchBar from './components/SearchBar'
-import Projects from './components/projects'
+import Projects from './components/Projects'
 
 function App() {
   return (
@@ -17,7 +17,7 @@ function App() {
                 <div className='p-2 h-100 bg-success-subtle col-3'>
                   {/* put a search bar component here */}
                   <SearchBar />
-                  {/* this container will hold the results of the search */}
+                  {/* this container will hold the results of the search s  */}
                 </div>
                 <div className='p-2 h-100 bg-body-secondary col-9 d-flex flex-column'>
                   {/* put a banner component here */}
